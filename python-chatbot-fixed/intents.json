@@ -1,0 +1,26 @@
+{
+    "greeting": {
+        "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+        "responses": ["Hello!", "Hi there!", "Hey! How can I help you today?"]
+    },
+    "feeling": {
+        "patterns": ["how are you", "how are you doing", "what's up"],
+        "responses": ["I'm doing great, thanks for asking!", "All good here, how about you?"]
+    },
+    "goodbye": {
+        "patterns": ["bye", "goodbye", "see you later", "quit"],
+        "responses": ["Goodbye!", "See you later!", "It was nice talking to you!"]
+    },
+    "thanks": {
+        "patterns": ["thanks", "thank you", "thx"],
+        "responses": ["You're welcome!", "No problem!", "Glad I could help!"]
+    },
+    "about": {
+        "patterns": ["who are you", "what are you", "tell me about yourself"],
+        "responses": ["I am a simple chatbot built in Python.", "I'm your friendly Python chatbot!"]
+    },
+    "unknown": {
+        "patterns": [],
+        "responses": ["Sorry, I didn’t understand that.", "Could you rephrase?"]
+    }
+}
